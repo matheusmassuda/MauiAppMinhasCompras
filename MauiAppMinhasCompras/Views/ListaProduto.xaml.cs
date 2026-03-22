@@ -139,4 +139,9 @@ public partial class ListaProduto : ContentPage
             lst_produtos.IsRefreshing = false;
         }
     }
+
+    private void AbrirRelatorio(object sender, EventArgs e)
+    {
+        Navigation.PushAsync(new Relatorio());
+    }
 }

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppMinhasCompras.Views.Relatorio"
+             Title="Relatório">
+
+    <VerticalStackLayout Padding="10">
+
+        <Label Text="Data Inicial"/>
+        <DatePicker x:Name="dt_inicio"/>
+
+        <Label Text="Data Final"/>
+        <DatePicker x:Name="dt_fim"/>
+
+        <Button Text="Filtrar"
+                Clicked="OnFiltrarClicked"/>
+
+        <ListView x:Name="lst_relatorio">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <TextCell Text="{Binding Descricao}"
+                              Detail="{Binding Total}"/>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+    </VerticalStackLayout>
+
+</ContentPage>
