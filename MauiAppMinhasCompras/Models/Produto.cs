@@ -28,7 +28,7 @@ namespace MauiAppMinhasCompras.Models
             get => _quantidade;
             set
             {
-                if (value == null || value < 0)
+                if (value < 0)
                 {
                     throw new Exception("A quantidade deve ser maior que zero");
                 }
@@ -39,7 +39,7 @@ namespace MauiAppMinhasCompras.Models
             get => _preco;
             set
             {
-                if (value == null || value < 0)
+                if (value < 0)
                 {
                     throw new Exception("O preço deve ser maior que zero");
                 }
